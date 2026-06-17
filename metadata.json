@@ -1,0 +1,6 @@
+{
+  "name": "Screen Mirroring & Remote Assistant",
+  "description": "Premium screen mirroring and remote control app with USB ADB debugging guidance, wireless pairings, real-time latency diagnostics, multi-channel audio loopback mixer, and Gemini-powered screen analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
